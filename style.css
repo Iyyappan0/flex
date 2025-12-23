@@ -1,0 +1,46 @@
+body {
+  font-family: "Google Sans Flex", sans-serif;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+.container {
+  background-color: darkslategrey;
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+}
+.container div {
+  height: 300px;
+  width: 200px;
+  padding: 10px;
+  padding-right: px;
+  flex-grow: 1;
+  border: 5px solid black;
+  border-radius: 15px;
+  margin: 10px;
+}
+.head {
+  background-color: darkslategrey;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border: 5px solid black;
+  border-radius: 15px;
+}
+#main{
+  background-color:darkslategrey;
+  margin: 0;
+
+}
+footer{
+  color: white;
+  border: 5px solid black;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+  height:10%;
+}
